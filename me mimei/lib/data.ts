@@ -1,0 +1,208 @@
+import type { Product, CategoryInfo, DailyOffer } from './types'
+
+// Links reais de afiliado por plataforma
+export const affiliateLinks = {
+  shopee: 'https://collshp.com/jackt.ribas',
+  magalu: 'https://www.magazinevoce.com.br/magazinein_2238905/',
+  mercadolivre: 'https://www.mercadolivre.com.br/social/jackelinetabordaribas',
+  natura: 'https://www.natura.com.br/consultoria/memimeishopping',
+  shein: 'https://onelink.shein.com/16/4zujzzfa55bw',
+}
+
+// Links de redes sociais
+export const socialLinks = {
+  whatsapp: 'https://chat.whatsapp.com/EmbBZHBYVCZDlnZMLUI5Um?mode=wwt',
+  instagram: 'https://www.instagram.com/memimeishopping/',
+  facebook: 'https://web.facebook.com/memineishopping/',
+}
+
+export const categories: CategoryInfo[] = [
+  { id: 'moda', name: 'Moda', icon: '👗', count: 234 },
+  { id: 'beleza', name: 'Beleza', icon: '💄', count: 189 },
+  { id: 'eletronicos', name: 'Eletrônicos', icon: '📱', count: 156 },
+  { id: 'casa', name: 'Casa', icon: '🏠', count: 98 },
+  { id: 'acessorios', name: 'Acessórios', icon: '👜', count: 145 },
+]
+
+export const products: Product[] = [
+  {
+    id: '1',
+    title: 'Vestido Midi Floral Elegante',
+    price: 89.90,
+    originalPrice: 159.90,
+    image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop',
+    link: affiliateLinks.shopee,
+    category: 'moda',
+    platform: 'shopee',
+    badge: 'bestseller',
+    createdAt: new Date(),
+  },
+  {
+    id: '2',
+    title: 'Kit Skincare Completo 7 Passos',
+    price: 129.90,
+    originalPrice: 249.90,
+    image: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=400&fit=crop',
+    link: affiliateLinks.natura,
+    category: 'beleza',
+    platform: 'natura',
+    badge: 'trending',
+    createdAt: new Date(),
+  },
+  {
+    id: '3',
+    title: 'Fone Bluetooth TWS Premium',
+    price: 79.90,
+    originalPrice: 149.90,
+    image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=400&fit=crop',
+    link: affiliateLinks.mercadolivre,
+    category: 'eletronicos',
+    platform: 'mercadolivre',
+    badge: 'secret',
+    createdAt: new Date(),
+  },
+  {
+    id: '4',
+    title: 'Conjunto de Almofadas Decorativas',
+    price: 59.90,
+    originalPrice: 99.90,
+    image: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=400&h=400&fit=crop',
+    link: affiliateLinks.magalu,
+    category: 'casa',
+    platform: 'magalu',
+    createdAt: new Date(),
+  },
+  {
+    id: '5',
+    title: 'Bolsa Transversal Couro Sintético',
+    price: 69.90,
+    originalPrice: 139.90,
+    image: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=400&fit=crop',
+    link: affiliateLinks.shein,
+    category: 'acessorios',
+    platform: 'shein',
+    badge: 'bestseller',
+    createdAt: new Date(),
+  },
+  {
+    id: '6',
+    title: 'Blusa Cropped Tricot Inverno',
+    price: 49.90,
+    originalPrice: 89.90,
+    image: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=400&fit=crop',
+    link: affiliateLinks.shein,
+    category: 'moda',
+    platform: 'shein',
+    badge: 'trending',
+    createdAt: new Date(),
+  },
+  {
+    id: '7',
+    title: 'Paleta de Sombras 18 Cores',
+    price: 39.90,
+    originalPrice: 79.90,
+    image: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&h=400&fit=crop',
+    link: affiliateLinks.shopee,
+    category: 'beleza',
+    platform: 'shopee',
+    badge: 'secret',
+    createdAt: new Date(),
+  },
+  {
+    id: '8',
+    title: 'Smartwatch Fitness Tracker',
+    price: 149.90,
+    originalPrice: 299.90,
+    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop',
+    link: affiliateLinks.mercadolivre,
+    category: 'eletronicos',
+    platform: 'mercadolivre',
+    badge: 'bestseller',
+    createdAt: new Date(),
+  },
+  {
+    id: '9',
+    title: 'Luminária LED Touch Moderna',
+    price: 89.90,
+    originalPrice: 149.90,
+    image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=400&fit=crop',
+    link: affiliateLinks.magalu,
+    category: 'casa',
+    platform: 'magalu',
+    badge: 'trending',
+    createdAt: new Date(),
+  },
+  {
+    id: '10',
+    title: 'Relógio Feminino Dourado',
+    price: 119.90,
+    originalPrice: 199.90,
+    image: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=400&fit=crop',
+    link: affiliateLinks.shopee,
+    category: 'acessorios',
+    platform: 'shopee',
+    createdAt: new Date(),
+  },
+  {
+    id: '11',
+    title: 'Calça Wide Leg Alfaiataria',
+    price: 99.90,
+    originalPrice: 179.90,
+    image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=400&fit=crop',
+    link: affiliateLinks.shein,
+    category: 'moda',
+    platform: 'shein',
+    createdAt: new Date(),
+  },
+  {
+    id: '12',
+    title: 'Sérum Vitamina C Anti-idade',
+    price: 59.90,
+    originalPrice: 119.90,
+    image: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop',
+    link: affiliateLinks.natura,
+    category: 'beleza',
+    platform: 'natura',
+    badge: 'bestseller',
+    createdAt: new Date(),
+  },
+]
+
+export const dailyOffers: DailyOffer[] = [
+  {
+    ...products[0],
+    endsAt: new Date(Date.now() + 4 * 60 * 60 * 1000),
+    stock: 12,
+  },
+  {
+    ...products[2],
+    endsAt: new Date(Date.now() + 6 * 60 * 60 * 1000),
+    stock: 5,
+  },
+  {
+    ...products[7],
+    endsAt: new Date(Date.now() + 2 * 60 * 60 * 1000),
+    stock: 3,
+  },
+  {
+    ...products[11],
+    endsAt: new Date(Date.now() + 8 * 60 * 60 * 1000),
+    stock: 20,
+  },
+]
+
+export const platformNames: Record<string, string> = {
+  shopee: 'Shopee',
+  magalu: 'Magalu',
+  mercadolivre: 'Mercado Livre',
+  natura: 'Natura',
+  shein: 'Shein',
+}
+
+export const platformColors: Record<string, string> = {
+  shopee: 'bg-orange-500',
+  magalu: 'bg-blue-600',
+  mercadolivre: 'bg-yellow-500',
+  natura: 'bg-amber-600',
+  shein: 'bg-black',
+}
